@@ -1,0 +1,167 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1410.4,1734.4" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="45">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="496,1669.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: ACME System 1 - Log In" sap:VirtualizedContainerService.HintSize="433.6,1557.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="517c6e6f-48ad-4c99-91c7-cadd8a239879" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="400,1340.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Email'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="337.6,218.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="517c6e6f-48ad-4c99-91c7-cadd8a239879" Text="sudharsanav.bcs22@rathinam.in" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/login" DesignTimeRectangle="334, 596, 606, 43" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'INPUT email'" FullSelectorArgument="&lt;webctrl id='email' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='email' tag='INPUT' type='email' class='form-control ' aaname='Email:' /&gt;" Guid="aa0457d6-67c1-4c42-8003-58df3d4a0ef1" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmIAAAAvCAYAAABAD6Z9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAICSURBVHhe7dq7bupAGIXRvP+z4RJETwENuAEFzGWONhISDqRIAudv1pJ2M5j+09gfDQCAEh9fDwAA+D+ehth6vW7z+bx1Xdcmk4mZmZmZ/WFpqrRVGuveQ4gtFos2nU7bcrlsm82m9X1vZmZmZn9YmiptlcZKa92MQiyVlgfyh+122z4/P9t+v2+Hw8HMzMzMfrG0VJoqbZXGSmvdbsZGIZYrs9VqdX34dDq1y+ViZmZmZi9Y2ipRltZKcz2EWN5fptbO5/P9MQAAL5DG2u121+aKUYjlY7JcoaXaAAB4rTTWMAzX5oqHEDsej/dHAAC8UFrr2xDL+0sAAN4jrSXEAAAKCDEAgCJCDACgiBADACgixAAAiggxAIAiQgwAoIgQAwAoIsQAAIoIMQCAIkIMAKCIEAMAKCLEAACKCDEAgCJCDACgiBADACgixAAAiggxAIAiQgwAoIgQAwAoIsQAAIoIMQCAIkIMAKCIEAMAKCLEAACKCDEAgCJCDACgiBADACgixAAAiggxAIAi34ZY13VtGIb7IwAAXiitleaKUYjN5/O2Xq/vjwAAeKG0VporRiGWH2azmdeTAABvkMZKa90uvkYhFovF4vpA3/ftfD5//RkAgB9KU6Wt0lhprZuHEIvblVneX+ZjMjMzMzP7/dJUzz4BexpiAAC8nxADACjyDyYcq9hbswwEAAAAAElFTkSuQmCC" InformativeScreenshot="eacc1d061feab1e5067cb06df58548aa.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="334, 565, 53, 25" ElementType="Text" FriendlyName="'Email'" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Email:' check:innerText='Email:' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADkAAAAdCAYAAAAQJcSlAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAEESURBVFhH7ZVtCoMwDIa9k6dZr1I8jHgSwZMIniNjEtOPJauOTkfMC/kTmuZ9mogN3EBNntAog9Qig9SiG0LOA7i2hbYQfkyqfqvIE/UdPXpxMMzZeUYGKcWpkJxqQe4BmToEfwywZA+01dOZNTxM0h1M7SrOEws5gd/u6NIudSDZcOAeeQ4fZEc99ec81YIUQzDpesySgdREOIvTpF4Fo/8DGa+h0Iw1FrT0Lu1zGFJWHcgoF0PSdF9ijL2BxXEG5KFv8htIdq2ZLeA85XcVdBkkTVGoPQXyY6CBKpDS+h6GZB4IdRlksZcKyCQXIMI0819NLUilMkgtMkgtMkgtMkgtegLiq84X5jAVhQAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="337.6,218.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" IsPassword="True" ScopeIdentifier="517c6e6f-48ad-4c99-91c7-cadd8a239879" Text="Suss007!" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/login" DesignTimeRectangle="334, 689, 606, 43" DesignTimeScaleFactor="1.25" ElementType="InputBoxPassword" FriendlyName="'INPUT password'" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control ' aaname='Password:' /&gt;" Guid="a3abf6ff-9572-4861-9622-0a36cc978833" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmIAAAAvCAYAAABAD6Z9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAICSURBVHhe7dq7bupAGIXRvP+z4RJETwENuAEFzGWONhISDqRIAudv1pJ2M5j+09gfDQCAEh9fDwAA+D+ehth6vW7z+bx1Xdcmk4mZmZmZ/WFpqrRVGuveQ4gtFos2nU7bcrlsm82m9X1vZmZmZn9YmiptlcZKa92MQiyVlgfyh+122z4/P9t+v2+Hw8HMzMzMfrG0VJoqbZXGSmvdbsZGIZYrs9VqdX34dDq1y+ViZmZmZi9Y2ipRltZKcz2EWN5fptbO5/P9MQAAL5DG2u121+aKUYjlY7JcoaXaAAB4rTTWMAzX5oqHEDsej/dHAAC8UFrr2xDL+0sAAN4jrSXEAAAKCDEAgCJCDACgiBADACgixAAAiggxAIAiQgwAoIgQAwAoIsQAAIoIMQCAIkIMAKCIEAMAKCLEAACKCDEAgCJCDACgiBADACgixAAAiggxAIAiQgwAoIgQAwAoIsQAAIoIMQCAIkIMAKCIEAMAKCLEAACKCDEAgCJCDACgiBADACgixAAAinwbYl3XtWEY7o8AAHihtFaaK0YhNp/P23q9vj8CAOCF0lpprhiFWH6YzWZeTwIAvEEaK611u/gahVgsFovrA33ft/P5/PVnAAB+KE2VtkpjpbVuHkIsbldmeX+Zj8nMzMzM7PdLUz37BOxpiAEA8H5CDACgiBADACjyDywVrRwzv0A4AAAAAElFTkSuQmCC" InformativeScreenshot="63de4202df96658d16f374148148a8a0.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="334, 657, 89, 25" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl aaname='Password:' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Password:' tag='LABEL' type='' class='' check:innerText='Password:' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAF0AAAAdCAYAAADIKWCvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAIlSURBVGhD7ZjrjcIwDMfZqdPQVSKGqToJEpMgMUdObePEzxSOgk86/yV/aNr48XMeiFMOfV0nPhD6vAK6gwK6gwK6gwK6gwK6gyj0+5zHYciDZec5P8iE0KZbToXROO0Teg36ainfyKTQF6A/5/h/6SDo6UreEMfDBa11rVHiGHrk+cybN+b5Tj6iMaq1nfWYRjFGfJO4OojbZSdXwgDn02JSH8u4Fsvg9TZ0DThYLUYDDobBa8DBSsE1HppHckDj18TGev4tf8jWmnu1bPYW9J6B49px5LStxlKI2kglIQGJzt1itqJrcXUejVHzKM1vq9NoNCwSwoDdXyhWg0sb8RnofDtW8ZUkoetHShGBZ1/WNsxibEVuELTtX8SbLRrd1GKx/DpzNL0GnXVMgsbWAAswqi9964oiKqSl8DYnXcr42gzIS4IUxyZ/x5+Rah1i4XWaqsiEzgNKMUgFojherO/NJPVGakdTmiBffJmNeZ5wY3bq4u/4M9IfgI6KR9/a0KnMrUqk/zIRO6c03BrvQukcL5yBmfNRxwsPKKVdFHiVliLQWd1rDn8GqYWyyxMKbT5kvN9cpIIBjltrPvAiFQEViZVFDIrTjxWZvH6sgNEVpDR3EbmT+A7q+Uffdhns1PIN6CIJcolRUHwV8vcgrZEyFxwXw7ULBQn//Hx+ggH1sTRdq9nOJf5ldFBAd1BAd1BAd1BAd1BAd1BAd1BAd1BAd9APQcF5JOwtAA0AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NClick ClickType="Single" DisplayName="Click 'Login'" sap:VirtualizedContainerService.HintSize="337.6,157.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="517c6e6f-48ad-4c99-91c7-cadd8a239879" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/login" DesignTimeRectangle="334, 802, 75, 42" DesignTimeScaleFactor="1.25" ElementType="Button" FriendlyName="'Login'" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='btn btn-primary' aaname='                             Login                         ' check:innerText='Login' /&gt;" Guid="9d5d9be8-9f87-47b6-9921-e5689b5a527c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE8AAAAuCAYAAABpnER5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALhSURBVGhD7ZtNSxtBGMf9RAXJsZ8ht34IL7W3UuwXsAfJyS+gpdhiQQ/JHopFJL1sw4KEYCxNoo2GsCxKdjHpriz/8kzeZ1+SdZrE6PPA75B5YWd/PDM7gZkVcDw4VuQCjukjVF62UMOrzRxW33zCi9cfnzXkgFyQEzkC8jb3f+Llu32svj1EaiOH1Ib2zMkJF+SE3IzGmDyyS41YWhg54WY0A8fkiakqMk7uyBDkhhyFyqP5zVkXR/c7ECqPFshgB2YUcsTyHgjLU4DlKcDyFGB5CrA8BVieArOTl7VgA7ArZ8G6mVFHlQZv1kPq/j8sT4EnJm++PAp56b0a8qYH1+89/N5D9byG9bF2x/hgtGC5vTa+h6pRgmYC6FjIiDZS5hUcAB70kxr0G2/wbu6dA+3wODCOpCxe3k4d1Xt6oofrShOaYaJsdy26Zn0gcL3gQHjrONCLDeSv/sKFD5f6xsqDaOPaLeSNfj8qvMW2PJaELFjeMT436GkedG00E35g94oE+jj9piG1dYky/byzkNka9h8KjZcHqzGWxZkKZaEHPSuPJxkLllfrSrlpYk2u+2rCogT58xupfEuM6bqoS/3PoHcmy7s2pCnaK68W5PEkY8Hyui8rBEXUkYi00e5lp9xGw8HENS9EUlR5QpZC3lqR5YUwedqK/orTNiApqjwhC5Y3+YNRPon+YKS/3071wQhIiipPyMzl4a6NatMJclHHe2o37VbllKbucKtydNHuihNlT1VeVAxeOGKTXPoVskl2YAvR/U3y5ROdtnOht+ZZDaQDdbNnOeR9MWH5Pqzz8fUzrU2zrs6O5ZC3UURerAE+rCsTmtHAUcWBWBrvHRzsyO3nw5LI05DaLkFrjqyLvg/bNLG7p/4H/6Esj7xHCMtTgOUpwPIUYHkKsDwFWJ4CkfL4cOMkYg438rHaeGKP1fKB7jgmHOim4KsEMlNeJegHX2IZkugSC8f0wfIU4h8Zw5H6xL7ITwAAAABJRU5ErkJggg==" InformativeScreenshot="fc6a1e7111d0c21a3d562ff720bba64d.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ClickType="Single" DisplayName="Click 'Work Items'" sap:VirtualizedContainerService.HintSize="337.6,157.6" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="517c6e6f-48ad-4c99-91c7-cadd8a239879" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/" DesignTimeRectangle="334, 580, 250, 57" DesignTimeScaleFactor="1.25" ElementType="Button" FriendlyName="'Work Items'" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' type='button' class='btn btn-default btn-lg' check:innerText='Work Items' /&gt;" Guid="c08f68c3-8e3a-4c2c-a877-9bf8ee39b00d" ImageBase64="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" InformativeScreenshot="5305f68111877b16695125f48d055639.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="334, 511, 250, 57" ElementType="Button" FriendlyName="'User options'" FullSelectorArgument="&lt;webctrl parentid='dashmenu' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='dashmenu' tag='BUTTON' type='button' class='btn btn-default btn-lg dropdown-toggle' aaname='                  User options' check:innerText='User options' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[ExtractDataTable]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table'&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='Actions' ReferenceName='Actions' ReferenceIdx='0'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='WIID' ReferenceName='WIID' ReferenceIdx='1'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='Description' ReferenceName='Description' ReferenceIdx='2'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='Type' ReferenceName='Type' ReferenceIdx='3'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='Status' ReferenceName='Status' ReferenceIdx='4'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='Date' ReferenceName='Date' ReferenceIdx='5'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xD;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Actions' attr='text' /&gt;&lt;column name='WIID' attr='text' /&gt;&lt;column name='Description' attr='text' /&gt;&lt;column name='Type' attr='text' /&gt;&lt;column name='Status' attr='text' /&gt;&lt;column name='Date' attr='text' /&gt;&lt;/extract-table&gt;" sap:VirtualizedContainerService.HintSize="337.6,157.6" sap2010:WorkflowViewState.IdRef="NExtractData_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="517c6e6f-48ad-4c99-91c7-cadd8a239879" Version="V3">
+              <uix:NExtractData.NextLink>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/work-items" DesignTimeRectangle="1550, 892, 28, 28" DesignTimeScaleFactor="1.25" ElementType="Text" FriendlyName="'&gt;'" FullSelectorArgument="&lt;webctrl aria-label='Next »' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Next »' tag='A' type='' class='page-numbers' aaname='&amp;gt;' check:innerText='&amp;gt;' /&gt;" Guid="7c20dc60-da7d-4726-8961-71f58252cdfb" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAGGSURBVFhHxZe/a4NAHMXz10pxyJAlQylZM4RSSpcundKhHTu0g2PXDg4uHTIFKYqDKLjJK09Q6v3wTrn0HjxCvO/dfbz73lddwbNW4oX/ljVA27ZomgZlWaIoCuR5jizLul/+53W2M26OjAAcsKqqbjJbM94WZBKAd9Tf6VyzH/ubpAWo61oadIk5zpSUAK4m7z0FIQFw2cQBXFi3HSMAJs7SPTeZ46oScwQwN9vnmuOLGgBIJ3YQnbzssX+KkKRym63FVRgAbPY+OW4RBAGCqxDX92/4OskxJou5MACwkonBkn9SxNEzDjdrhAQJQmxvX/H5ncqxGnMeJQDLqRg86XOM6HiH3SbsVmW9e8R7bAbhPEqA5dmf4vTxgE3IFTkgktrH5jxKADHQ6IUrQC8HcJADtBLAZgtcnALtFtgkoYs6oE1Cq2PowNpjaFOIXFhbiGxKsQtrSzHl9WFEeX8cU5fKBXHve0kAlNdXsl6uIKYmp7QAlNfX8l5eP0z+ytun2aXlHeAXgEIuGYthqdYAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive" />
+              </uix:NExtractData.NextLink>
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable DesignTimeRectangle="336, 347, 1248, 526" DesignTimeScaleFactor="1.25" FriendlyName="'Actions WIID'" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;" Guid="51d0da9b-1ba6-4cef-a830-f07e2a1bba89" InformativeScreenshot="cb33f4094006b1fdc7c94eee5b2cd486.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector" Version="V1" Visibility="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+            <ui:WriteRange StartingCell="{x:Null}" AddHeaders="True" DataTable="[ExtractDataTable]" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="337.6,116" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="Sheet1" WorkbookPath="OutTable.xlsx" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAShSURBVFhHvdd7TFNXHAfw3wbr7NQ94hLnGImTbOJI/GeaZX9sYXMbM5mL8Q/3z2RGk4mbZhth5SVCebT1AmXjoZY9NAiCzJDoyPbHImAVevu6t71t54CWRxYqdEBFnCYE+C3nXm+53NBOsPWPb8gp9/T3yem55wGgYYZBw9wGDTP1iENqDgFoGAyljMS+0I567EIN6WegYYKhhtqGkG9GOGaJTfJJzAJCx9ecIIAp0DL8P9MueFsN3Pi+3Kv+jOwVRuyb1enPyDMKIW1Vlz9DS48dyOwYKYFSO0IxP9KTAoCIjltwT9vgDgM3DrlX/ZC9woh9szr9kGcUQtqqLj9o6THI7BgBxQkW4bgVQSsFFFvx3Wbv0VgDfnRObIkngCI5oMiKO1t9X0YLMDozv2lbras7tcVrkAIMzPirYQFpUQIg4vNxOgfCF0aEQ0Y81j16WQTozWPhAR/9sgBIrHPXKyknA2ob836rr1peSMzWn/4yQrHN+nSlk4srZQ6Svl0376bDwU6EKg7h624EHYsioMIcCA/YdXEBoCx33IUiG0K2Cbed7Q3IC4tJqHUj5JgQSmwIavuZ+wBI+uEGwpFrfNp8U+plA57RcyYosSPkmfHNxr4r8sJiNp3yzPLvtsaOz33HFUoAUNA5sieHDrzW5psKzYHTkebAIkAlZ5YAOuWFJYB58gwBrC53FskAkEMHYOzfucdEQL1jInYAhY4NATae9KCyxIZPUSwm1rmrREADNxllwGnPnAhQSkZgrd6J8K2JX4IVlIMSAU3u6ANCIyAFJNa5EQos/Ob2QrWrSAQ0RhuQFAbwEnk7CKDUjuu/XwHgWf0DA5b8CVYE+FgCWHXCYeF3rXwzbm/o65AXFpNc75nhAVp+r1c/FEC6Eq7VO91QbENQmXBHi/d3eWExiScXCq2udJY/FODt894Q4LPfhi/DNz0IWT34RlO/X15YTDzl5LdyyKaxmgkcFgEv1qwA8FbjAuCMZ/IQv5SSTSXfjL23Z16WF59H3Aq5NFmC+ddt6M7MBhGwvtq1fMB7LYsAoKxwIORahIcLrZh/7eb+cksgufnP4JacrhEVv1eUMghHruPrjX23hu7M8H0jjUBDJMCHku2YANr/nj4Mn14RzotkPmTTqKhwCu0sk3CGJEU+N2JwDj+QAhLJHCA/TZkdN1S7Cx9oBJYAwCftw3bI7EH4qlvoRHY+csAstCL5XKG24r4/RqjgHIIUAFoW4eh1fhJDKVMnApo9ywdA+8D09r1tA7+uoxy4hmIxXsdigp6bTr80eG743qxi+N4syAHvnO+/lVTjmt1s8GBqk1clAs5yETajCADY2zYA6ygHrKFYiNexkKDnIP3SIJDiYQCQVOOCzQYPpDZ5Q9vxKSYCIK3VFzqUxgrws2MiOSxgZ6tv1yMAwJPUUsfyAgvuvjhQduFGcGOVJZBSTi8ORQdSKulAis40yrcrl3jm/1LL/PMKRY/tjicTVG0NXUyEq1kZg3FaFldRDnxcyyIZpmjnCTL0GlZYO4TrIH81ExrkrkauS+T1IrpYRPxu2eW0nx8KDRPgo73/NxZZ/N2kZu9/PqMYP3lO0UYAAAAASUVORK5CYII=" InformativeScreenshot="81231807cfcf9bc02b7594d046909776.jpg" Selector="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" Url="https://acme-test.uipath.com/login" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
